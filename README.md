@@ -1,7 +1,7 @@
 # PageHTML
-'''
+```
 let iron=235;
-'''
+```
 # Заходим в папку с работой и вверху пием cmd
 #git config --global user.email "Пишите свой имейл"
 # git config --global user.name "Пишите своё имя"
