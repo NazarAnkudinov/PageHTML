@@ -1,5 +1,5 @@
 # PageHTML
-''' javascript
+'''
 let iron=235;
 '''
 # Заходим в папку с работой и вверху пием cmd
